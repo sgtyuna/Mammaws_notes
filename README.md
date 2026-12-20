@@ -45,3 +45,5 @@ npm test
 ## Releasing a change
 
 When any app file changes, raise the number in `CACHE` at the top of `sw.js` (for example `mammaws-notes-v2`). That tells phones to pick up the new copy.
+
+Automatic checks run on every pull request (`scripts/check.mjs`). Where things stand and what comes next: see `NEXT.md`.
